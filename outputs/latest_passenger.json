@@ -1,0 +1,16 @@
+{
+  "PassengerId":892,
+  "Sex":1,
+  "Age":36.6821613215,
+  "Pclass":3,
+  "Fare":162.7714204373,
+  "Parch":1,
+  "SibSp":1,
+  "Embarked":1,
+  "Survived":1,
+  "family_size":3,
+  "is_alone":0,
+  "event_time":"2026-03-31 20:39:28.999655",
+  "prediction":0,
+  "probability":0.1150567606
+}

@@ -1,0 +1,2 @@
+PassengerId,Sex,Age,Pclass,Fare,Parch,SibSp,Embarked,Survived,family_size,is_alone,event_time,prediction,probability
+892,1,36.68216132145308,3,162.77142043727912,1,1,1,1,3,0,2026-03-31 20:39:28.999655,0,0.11505676
